@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+    <title>Ntsako Shiluvane | Mondela FinTech</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+            color:#333;
+        }
+
+        /* ================= NAVBAR ================= */
+
+        header{
+            background:#001f4d;
+            color:white;
+            padding:15px 40px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            flex-wrap:wrap;
+        }
+
+        .logo{
+            display:flex;
+            align-items:center;
+            gap:10px;
+        }
+
+        .logo img{
+            width:70px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin-left:20px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:#00bfff;
+        }
+
+        /* ================= HOME SECTION ================= */
+
+        .hero{
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            flex-wrap:wrap;
+            padding:60px 40px;
+            background:white;
+        }
+
+        .hero-text{
+            flex:1;
+            min-width:300px;
+            padding:20px;
+        }
+
+        .hero-text h1{
+            font-size:50px;
+            color:#001f4d;
+            margin-bottom:20px;
+        }
+
+        .hero-text p{
+            font-size:18px;
+            line-height:1.8;
+        }
+
+        .hero-image{
+            flex:1;
+            min-width:300px;
+            text-align:center;
+        }
+
+        .hero-image img{
+            width:350px;
+            border-radius:20px;
+            box-shadow:0 4px 12px rgba(0,0,0,0.3);
+        }
+
+        /* ================= ABOUT SECTION ================= */
+
+        .about{
+            max-width:1100px;
+            margin:50px auto;
+            background:white;
+            padding:50px;
+            border-radius:15px;
+            box-shadow:0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .about h2{
+            color:#001f4d;
+            margin-bottom:20px;
+            font-size:35px;
+        }
+
+        .about p{
+            font-size:18px;
+            line-height:1.9;
+            margin-bottom:20px;
+        }
+
+        /* ================= CONTACT SECTION ================= */
+
+        .contact{
+            max-width:1100px;
+            margin:50px auto;
+            background:white;
+            padding:50px;
+            border-radius:15px;
+            box-shadow:0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .contact h2{
+            color:#001f4d;
+            margin-bottom:20px;
+            font-size:35px;
+        }
+
+        .contact p{
+            font-size:18px;
+            margin-bottom:15px;
+        }
+
+        form{
+            margin-top:30px;
+        }
+
+        input,
+        textarea{
+            width:100%;
+            padding:15px;
+            margin-top:10px;
+            margin-bottom:20px;
+            border:1px solid #ccc;
+            border-radius:8px;
+            font-size:16px;
+        }
+
+        button{
+            background:#001f4d;
+            color:white;
+            border:none;
+            padding:15px 30px;
+            border-radius:8px;
+            font-size:16px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        button:hover{
+            background:#003b8e;
+        }
+
+        /* ================= FOOTER ================= */
+
+        footer{
+            background:#001f4d;
+            color:white;
+            text-align:center;
+            padding:30px 20px;
+            margin-top:50px;
+        }
+
+        footer a{
+            color:#00bfff;
+            text-decoration:none;
+            margin:0 10px;
+        }
+
+        footer p{
+            margin-top:10px;
+        }
+
+        /* ================= RESPONSIVE ================= */
+
+        @media(max-width:768px){
+
+            header{
+                justify-content:center;
+                text-align:center;
+            }
+
+            nav{
+                margin-top:15px;
+            }
+
+            .hero{
+                flex-direction:column;
+                text-align:center;
+            }
+
+            .hero-text h1{
+                font-size:38px;
+            }
+
+            .hero-image img{
+                width:280px;
+            }
+
+            .about,
+            .contact{
+                margin:20px;
+                padding:30px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <div class="logo">
+            <img src="logo.jpg" alt="Mondela Logo">
+            <h2>MONDELA FINTECH</h2>
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About Me</a>
+            <a href="#contact">Contact Us</a>
+        </nav>
+
+    </header>
+
+    <!-- ================= HOME ================= -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-text">
+
+            <h1>Ntsako Shiluvane</h1>
+
+            <p>
+                I am the Founder and CEO of Mondela FinTech, a South African fintech startup
+                focused on empowering SMEs, informal traders, and street vendors through
+                innovative digital payment solutions.
+                <br><br>
+
+                I am passionate about entrepreneurship, technology, and financial inclusion.
+                My vision is to build scalable and affordable fintech systems that help
+                businesses process payments directly from mobile devices.
+            </p>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="profile.jpg" alt="Ntsako Shiluvane">
+        </div>
+
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+
+    <section class="about" id="about">
+
+        <h2>About Me</h2>
+
+        <p>
+            My name is Ntsako Shiluvane, a young entrepreneur and technology enthusiast from South Africa.
+            I am the founder of Mondela FinTech, a company focused on transforming digital payments
+            for small businesses and informal traders.
+        </p>
+
+        <p>
+            I enjoy working on fintech innovations, software development, leadership development,
+            and business strategy. My goal is to create solutions that improve financial inclusion
+            and simplify digital transactions for underserved communities.
+        </p>
+
+        <p>
+            Apart from technology and business, I enjoy mentoring young innovators and contributing
+            to initiatives that empower youth through entrepreneurship and digital transformation.
+        </p>
+
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+
+    <section class="contact" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p><strong>Phone:</strong> +27 79 739 1526</p>
+        <p><strong>Email:</strong> ntsakoshil@gmail.com</p>
+        <p><strong>Location:</strong> Polokwane, South Africa</p>
+
+    
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <h3>Connect With Me</h3>
+
+        <p>
+            <a href="https://facebook.com">Facebook</a> |
+            <a href="https://instagram.com">Instagram</a> |
+            <a href="https://linkedin.com">LinkedIn</a>
+        </p>
+
+        <p>Phone: +27 79 739 1526</p>
+        <p>Email: ntsakoshil@gmail.com</p>
+
+        <p style="margin-top:15px;">
+            © 2026 Mondela FinTech | Designed by Ntsako Shiluvane
+        </p>
+
+    </footer>
+
+</body>
+</html>
+
